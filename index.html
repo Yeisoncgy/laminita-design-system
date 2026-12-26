@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dos sistemas de diseño</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="1-landing/sistema.css"><style>
+body{min-height:100svh;display:grid;grid-template-columns:1fr 1fr;background:var(--celeste)}
+.lado{position:relative;overflow:hidden;min-height:50svh;padding:clamp(24px,4vw,64px);display:flex;flex-direction:column;gap:22px}
+.lado h2{max-width:9ch}.lado .fila{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1}
+.lado img{position:absolute;left:clamp(24px,4vw,64px);bottom:0;width:128%;max-width:none;border-radius:16px 0 0 0;box-shadow:0 30px 80px -20px rgb(10 14 45 / .55)}
+.f{background:#0B0F22;color:#fff}.f .boton--linea:hover{background:#fff;color:var(--tinta)}.f .boton--claro{background:#fff;color:var(--tinta)}
+.lado .tope{height:clamp(180px,44svh,460px)}
+@media(max-width:820px){body{grid-template-columns:minmax(0,1fr)}.lado .tope{height:230px}}
+</style></head><body>
+<section class="lado"><h2 class="titulo">La página de venta</h2><div class="fila"><a class="boton boton--tinta" href="1-landing/index.html">Abrir la página</a><a class="boton boton--linea" href="1-landing/sistema.html">Sistema de diseño</a></div><div class="tope"></div><img src="imagenes/landing-computador.jpg" alt=""></section>
+<section class="lado f en-oscuro"><h2 class="titulo">El sistema financiero</h2><div class="fila"><a class="boton boton--claro" href="2-finanzas/index.html#resumen">Abrir el financiero</a><a class="boton boton--linea" href="2-finanzas/sistema.html">Sistema de diseño</a></div><div class="tope"></div><img src="imagenes/finanzas-computador.jpg" alt=""></section>
+</body></html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es-MX" data-locale="es-MX" data-theme="oscuro" data-marca="negocio" data-densidad="amplia">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title>Mi negocio</title>
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("obsidiana:tema")==="claro"?"claro":"oscuro")}catch(e){}</script>
+<link rel="stylesheet" href="dist/obsidiana.css">
+<link rel="stylesheet" href="negocio.css">
+<script src="dist/obsidiana.js" defer></script>
+</head>
+<body>
+<a class="ob-saltar" href="#contenido">Saltar al contenido</a>
+<div class="ob-app" data-ob-app>
+  <aside class="ob-lateral" aria-label="Navegación principal">
+    <div class="ob-lateral__marca">
+      <a class="ob-lateral__logo" href="#resumen"><span class="ob-lateral__simbolo" data-solo="plegada"><span data-icono="cartera" data-tamano="20"></span></span><span class="ob-lateral__logo-texto">Mi negocio</span></a>
+      <button type="button" class="ob-lateral__plegar" data-ob-plegar data-solo="desplegada" aria-label="Plegar barra lateral"><span data-icono="lateral"></span></button>
+    </div>
+    <nav class="ob-lateral__nav" aria-label="Secciones"><div class="ob-lateral__grupo">
+      <a class="ob-lateral__enlace" href="#resumen" data-ob-pista="Resumen" data-pista-solo="plegada" data-pista-lado="right"><span class="ob-lateral__icono" data-icono="panel"></span><span class="ob-lateral__texto">Resumen</span></a>
+      <a class="ob-lateral__enlace" href="#cotizador" data-ob-pista="Cotizador" data-pista-solo="plegada" data-pista-lado="right"><span class="ob-lateral__icono" data-icono="calculadora"></span><span class="ob-lateral__texto">Cotizador</span></a>
+      <a class="ob-lateral__enlace" href="#cobrar" data-ob-pista="Por cobrar" data-pista-solo="plegada" data-pista-lado="right"><span class="ob-lateral__icono" data-icono="cartera"></span><span class="ob-lateral__texto">Por cobrar</span></a>
+      <a class="ob-lateral__enlace" href="#movimientos" data-ob-pista="Movimientos" data-pista-solo="plegada" data-pista-lado="right"><span class="ob-lateral__icono" data-icono="pagos"></span><span class="ob-lateral__texto">Movimientos</span></a>
+    </div></nav>
+    <div class="ob-lateral__pie"><a class="ob-lateral__enlace" href="sistema.html"><span class="ob-lateral__icono" data-icono="capas"></span><span class="ob-lateral__texto">Sistema de diseño</span></a><button type="button" class="ob-lateral__enlace" id="reiniciar" data-ob-pista="Volver a los datos del principio" data-pista-lado="right"><span class="ob-lateral__icono" data-icono="deshacer"></span><span class="ob-lateral__texto">Datos inventados</span></button>
+      <button type="button" class="ob-lateral__plegar" data-ob-plegar data-solo="plegada" aria-label="Desplegar barra lateral"><span data-icono="lateral"></span></button></div>
+  </aside>
+  <div class="ob-app__principal">
+    <header class="ob-superior">
+      <nav class="ob-miga" aria-label="Ubicación"><ol><li><span class="ob-miga__actual" aria-current="page" data-ob-miga-actual>Resumen</span></li></ol></nav>
+      <button type="button" class="ob-buscador" data-ob-paleta-abrir aria-label="Buscar o ir a"><span data-icono="buscar"></span><span class="ob-buscador__texto">Buscar o ir a…</span><span class="ob-buscador__atajo"><kbd class="ob-tecla ob-tecla--sm" data-ob-mod>Ctrl</kbd><kbd class="ob-tecla ob-tecla--sm">K</kbd></span></button>
+      <div class="ob-superior__acciones"><div class="ob-tema" role="group" aria-label="Tema" data-ob-tema><button type="button" class="ob-tema__opcion" data-tema="claro" aria-label="Tema claro"><span data-icono="sol" data-tamano="14"></span></button><button type="button" class="ob-tema__opcion" data-tema="oscuro" aria-label="Tema oscuro"><span data-icono="luna" data-tamano="14"></span></button></div></div>
+    </header>
+    <main class="ob-app__contenido" id="contenido" tabindex="-1"><div data-ob-vistas="Mi negocio">
+
+      <div class="ob-pagina" data-vista="resumen" data-titulo="Resumen">
+        <header class="ob-pagina__encabezado"><div class="ob-pagina__titulos"><h1 class="ob-pagina__titulo">Diciembre</h1><p class="ob-pagina__contexto">Hasta hoy, 26 de diciembre</p></div>
+          <div class="ob-pagina__acciones"><a class="ob-boton ob-boton--primario" href="#cotizador"><span data-icono="nuevo"></span>Nuevo pedido</a></div></header>
+        <div class="ob-pila">
+          <section class="ob-grupo-cifras" aria-label="Resumen de diciembre">
+            <div class="ob-cifra" data-principal><div class="ob-cifra__etiqueta">Lo que ganaste</div><div class="ob-cifra__fila"><div class="ob-cifra__valor"><span class="ob-cifra__prefijo">$</span><span class="ob-cifra__numero" id="r-ganancia" data-ob-cifra="0">0</span></div><div class="ob-cifra__grafica" id="r-linea"></div></div><div class="ob-cifra__contexto" id="r-ganancia-c"></div></div>
+            <div class="ob-cifra"><div class="ob-cifra__etiqueta">Te deben</div><div class="ob-cifra__fila"><div class="ob-cifra__valor"><span class="ob-cifra__prefijo">$</span><span class="ob-cifra__numero" id="r-deben" data-ob-cifra="0">0</span></div></div><div class="ob-cifra__contexto" id="r-deben-c"></div></div>
+            <div class="ob-cifra"><div class="ob-cifra__etiqueta">Vendiste</div><div class="ob-cifra__fila"><div class="ob-cifra__valor"><span class="ob-cifra__prefijo">$</span><span class="ob-cifra__numero" id="r-vendido" data-ob-cifra="0">0</span></div></div><div class="ob-cifra__contexto" id="r-vendido-c"></div></div>
+          </section>
+          <div class="mn-dos">
+            <section class="ob-tarjeta"><header class="ob-tarjeta__encabezado"><h2 class="ob-tarjeta__titulo">Mes a mes</h2><div class="ob-tarjeta__acciones"><div class="ob-segmentado ob-segmentado--sm" id="r-medida" role="radiogroup" aria-label="Medida" data-ob-segmentado><button type="button" class="ob-segmentado__opcion" role="radio" aria-checked="true" data-valor="ganancia">Ganancia</button><button type="button" class="ob-segmentado__opcion" role="radio" aria-checked="false" data-valor="vendido">Ventas</button></div></div></header>
+              <div class="ob-tarjeta__cuerpo"><div id="r-meses"></div></div></section>
+            <section class="ob-tarjeta"><header class="ob-tarjeta__encabezado"><h2 class="ob-tarjeta__titulo">Cobra primero</h2><div class="ob-tarjeta__acciones"><a class="ob-boton ob-boton--fantasma ob-boton--sm" href="#cobrar">Ver todo</a></div></header>
+              <div class="ob-tarjeta__cuerpo"><div class="ob-lista ob-lista--lineas" id="r-lista"></div></div></section>
+          </div>
+          <section class="ob-tarjeta"><header class="ob-tarjeta__encabezado"><h2 class="ob-tarjeta__titulo">Lo que más te deja</h2><span class="ob-tarjeta__meta">Ganancia de diciembre por producto</span></header><div class="ob-tarjeta__cuerpo"><div id="r-productos"></div></div></section>
+        </div>
+      </div>
+
+      <div class="ob-pagina" data-vista="cotizador" data-titulo="Cotizador" hidden>
+        <header class="ob-pagina__encabezado"><div class="ob-pagina__titulos"><h1 class="ob-pagina__titulo">Cotizador</h1><p class="ob-pagina__contexto">Escoge los productos y mira cuánto te queda</p></div></header>
+        <div class="mn-cotiza">
+          <div class="mn-productos" id="c-productos"></div>
+          <section class="ob-tarjeta mn-cuenta" id="c-cuenta"><div class="ob-tarjeta__cuerpo mn-pila">
+            <div class="ob-campo"><span class="ob-etiqueta">Tu nivel</span><div class="ob-segmentado" id="c-nivel" role="radiogroup" aria-label="Tu nivel" data-ob-segmentado><button type="button" class="ob-segmentado__opcion" role="radio" aria-checked="false" data-valor="35">Mayorista 35 %</button><button type="button" class="ob-segmentado__opcion" role="radio" aria-checked="true" data-valor="45">Empresario 45 %</button></div></div>
+            <div class="ob-campo"><label class="ob-etiqueta" for="c-descuento">Descuento a tu clienta</label><div class="ob-deslizador-caja"><input type="range" class="ob-deslizador" id="c-descuento" min="0" max="30" step="5" value="0" data-ob-deslizador data-salida="#c-descuento-s" data-sufijo=" %"><output class="ob-deslizador-caja__salida" id="c-descuento-s">0 %</output></div></div>
+            <div><div class="ob-cifra mn-queda"><div class="ob-cifra__etiqueta">Te queda</div><div class="ob-cifra__fila"><div class="ob-cifra__valor"><span class="ob-cifra__prefijo">$</span><span class="ob-cifra__numero" id="c-queda" data-ob-cifra="0">0</span></div></div></div>
+              <div class="mn-reparto" aria-hidden="true"><i id="c-barra" style="width:0"></i><i></i></div><div class="mn-pie-claves"><span class="ob-t-etiqueta mn-prefijo">Tú pagas <b id="c-costo">$0</b></span><span class="ob-t-etiqueta mn-prefijo">Tu clienta paga <b id="c-total">$0</b></span></div></div>
+            <div class="ob-campo"><label class="ob-etiqueta" for="c-clienta">Clienta</label><div class="ob-selector-caja"><select class="ob-selector" id="c-clienta" data-ob-selector="buscar" data-marcador-busqueda="Buscar clienta"><option>Carmen Solís</option><option>Rosa Elena Paz</option><option>Marta Quintero</option><option>Silvia Arriaga</option><option>Patricia Lomas</option><option>Norma Villa</option><option>Alicia Bernal</option><option>Teresa Ocampo</option><option>Gloria Nájera</option><option>Irma Cárdenas</option></select></div></div>
+            <button type="button" class="ob-boton ob-boton--primario ob-boton--lg" id="c-guardar"><span data-icono="check"></span>Guardar pedido</button>
+          </div></section>
+        </div>
+        <div class="mn-abajo"><span>Te queda <b id="c-queda-2">$0</b></span><button type="button" class="ob-boton ob-boton--secundario" id="c-bajar">Ver la cuenta</button></div>
+      </div>
+
+      <div class="ob-pagina ob-pagina--llena" data-vista="cobrar" data-titulo="Por cobrar" hidden>
+        <header class="ob-pagina__encabezado"><div class="ob-pagina__titulos"><h1 class="ob-pagina__titulo">Por cobrar</h1><p class="ob-pagina__contexto" id="d-contexto"></p></div>
+          <div class="ob-pagina__acciones"><div class="ob-entrada-caja ob-barra-herramientas__busqueda"><span class="ob-entrada-caja__icono" data-icono="buscar"></span><input class="ob-entrada" type="search" placeholder="Clienta o pedido" aria-label="Buscar" id="d-buscar"></div></div></header>
+        <div class="ob-pila">
+          <div class="ob-tira" role="group" aria-label="Filtrar" data-ob-tira id="d-tira" style="--columnas:3">
+            <button type="button" class="ob-tira__elemento" aria-pressed="true" data-valor=""><span class="ob-tira__etiqueta">Todo</span><span class="ob-tira__valor"><span class="ob-tira__numero">$0</span></span></button>
+            <button type="button" class="ob-tira__elemento" aria-pressed="false" data-valor="vencido"><span class="ob-tira__etiqueta"><span class="ob-glifo" data-forma="rombo" style="--ob-glifo:var(--rojo)"></span>Vencido</span><span class="ob-tira__valor"><span class="ob-tira__numero">$0</span></span></button>
+            <button type="button" class="ob-tira__elemento" aria-pressed="false" data-valor="pendiente"><span class="ob-tira__etiqueta"><span class="ob-glifo" data-forma="anillo" style="--ob-glifo:var(--ambar)"></span>A tiempo</span><span class="ob-tira__valor"><span class="ob-tira__numero">$0</span></span></button>
+          </div>
+          <section class="ob-tarjeta mn-angosta"><div class="ob-tarjeta__cuerpo"><div class="ob-lista ob-lista--lineas" id="d-lista"></div></div></section>
+          <div class="ob-tabla-marco mn-ancha" data-ob-tabla id="d-tabla"><div class="ob-tabla-desplazable"><table class="ob-tabla" aria-label="Pedidos por cobrar">
+            <colgroup><col><col style="width:110px"><col style="width:170px"><col style="width:130px"><col style="width:130px"><col style="width:140px"></colgroup>
+            <thead><tr><th scope="col" data-id="clienta"><button type="button" class="ob-tabla__orden">Clienta</button></th><th scope="col" data-id="id"><button type="button" class="ob-tabla__orden">Pedido</button></th><th scope="col" data-id="estado">Estado</th><th scope="col" data-id="total" data-alineacion="derecha"><button type="button" class="ob-tabla__orden">Total $</button></th><th scope="col" data-id="debe" data-alineacion="derecha"><button type="button" class="ob-tabla__orden">Debe $</button></th><th scope="col" data-alineacion="derecha">Cobrar</th></tr></thead>
+            <tbody></tbody></table></div></div>
+        </div>
+      </div>
+
+      <div class="ob-pagina ob-pagina--llena" data-vista="movimientos" data-titulo="Movimientos" hidden>
+        <header class="ob-pagina__encabezado"><div class="ob-pagina__titulos"><h1 class="ob-pagina__titulo">Movimientos</h1><p class="ob-pagina__contexto" id="m-contexto"></p></div>
+          <div class="ob-pagina__acciones"><button type="button" class="ob-boton ob-boton--primario" data-ob-abrir="gasto"><span data-icono="nuevo"></span>Anotar gasto</button></div></header>
+        <div class="ob-pila">
+          <div class="ob-tira" role="group" aria-label="Filtrar" data-ob-tira id="m-tira" style="--columnas:3">
+            <button type="button" class="ob-tira__elemento" aria-pressed="true" data-valor=""><span class="ob-tira__etiqueta">Quedó en caja</span><span class="ob-tira__valor"><span class="ob-tira__numero">$0</span></span></button>
+            <button type="button" class="ob-tira__elemento" aria-pressed="false" data-valor="entra"><span class="ob-tira__etiqueta">Entró</span><span class="ob-tira__valor"><span class="ob-tira__numero">$0</span></span></button>
+            <button type="button" class="ob-tira__elemento" aria-pressed="false" data-valor="sale"><span class="ob-tira__etiqueta">Salió</span><span class="ob-tira__valor"><span class="ob-tira__numero">$0</span></span></button>
+          </div>
+          <section class="ob-tarjeta mn-angosta"><div class="ob-tarjeta__cuerpo"><div class="ob-lista ob-lista--lineas" id="m-lista"></div></div></section>
+          <div class="ob-tabla-marco mn-ancha" data-ob-tabla id="m-tabla"><div class="ob-tabla-desplazable"><table class="ob-tabla" aria-label="Movimientos de diciembre">
+            <colgroup><col style="width:120px"><col><col style="width:170px"><col style="width:150px"></colgroup>
+            <thead><tr><th scope="col" data-id="fecha"><button type="button" class="ob-tabla__orden">Día</button></th><th scope="col" data-id="concepto"><button type="button" class="ob-tabla__orden">Concepto</button></th><th scope="col" data-id="tipo">Tipo</th><th scope="col" data-id="monto" data-alineacion="derecha"><button type="button" class="ob-tabla__orden">Monto $</button></th></tr></thead>
+            <tbody></tbody></table></div></div>
+        </div>
+      </div>
+    </div></main>
+  </div>
+</div>
+
+<form class="ob-dialogo" id="abono" novalidate hidden>
+  <div class="ob-dialogo__encabezado"><h2 class="ob-dialogo__titulo" id="a-titulo">Registrar abono</h2><p class="ob-dialogo__descripcion" id="a-texto"></p></div>
+  <div class="ob-dialogo__cuerpo"><div class="ob-campo"><label class="ob-etiqueta" for="a-monto">¿Cuánto te dio?</label><input class="ob-entrada" id="a-monto" inputmode="numeric" autocomplete="off" required data-error="Escribe cuánto te dio"><div class="mn-abono"><button type="button" class="ob-boton ob-boton--secundario ob-boton--sm" id="a-todo">Todo</button><button type="button" class="ob-boton ob-boton--secundario ob-boton--sm" id="a-mitad">La mitad</button></div></div></div>
+  <div class="ob-dialogo__pie"><button type="button" class="ob-boton ob-boton--fantasma" id="a-recordar"><span data-icono="copiar"></span>Copiar recordatorio</button><div class="ob-dialogo__pie-acciones"><button type="submit" class="ob-boton ob-boton--primario">Guardar abono</button></div></div>
+</form>
+<form class="ob-dialogo" id="gasto" novalidate hidden>
+  <div class="ob-dialogo__encabezado"><h2 class="ob-dialogo__titulo">Anotar gasto</h2><p class="ob-dialogo__descripcion">Se resta de tu ganancia de diciembre.</p></div>
+  <div class="ob-dialogo__cuerpo"><div class="ob-formulario" style="--columnas:2"><div class="ob-campo ob-formulario__ancho"><label class="ob-etiqueta" for="g-concepto">¿En qué?</label><input class="ob-entrada" id="g-concepto" required data-error="Escribe en qué fue" autocomplete="off" placeholder="Bolsas, envío, gasolina"></div><div class="ob-campo"><label class="ob-etiqueta" for="g-monto">Monto $</label><input class="ob-entrada" id="g-monto" inputmode="numeric" required data-error="Escribe el monto" autocomplete="off"></div></div></div>
+  <div class="ob-dialogo__pie"><div class="ob-dialogo__pie-acciones"><button type="button" class="ob-boton ob-boton--secundario" data-ob-cerrar>Cancelar</button><button type="submit" class="ob-boton ob-boton--primario">Guardar gasto</button></div></div>
+</form>
+<script src="datos.js" defer></script><script src="negocio.js" defer></script>
+</body></html>

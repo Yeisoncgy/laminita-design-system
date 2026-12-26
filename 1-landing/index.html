@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo Sheló: tu catálogo en un solo link</title>
+<meta name="description" content="Manda un link por WhatsApp y tu clienta te regresa el pedido armado. 7 días gratis, sin tarjeta.">
+<meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="sistema.css">
+<link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+<header class="barra" id="barra">
+  <a class="barra__nombre" href="#inicio">Catálogo Sheló</a>
+  <nav aria-label="Secciones"><a href="#pedido">Pruébalo</a><a href="#link">Cómo funciona</a><a href="#planes">Planes</a></nav>
+  <a class="boton boton--tinta boton--sm" href="#planes">Probar gratis</a>
+</header>
+
+<main>
+<section class="portada" id="inicio" aria-label="Portada">
+  <div class="portada__escena">
+    <div class="portada__a">
+      <h1 class="portada-t"><span>Deja de mandar</span> <span>laminitas</span> <span>una por una.</span></h1>
+      <p class="guia">Tu catálogo entero cabe en un solo link de WhatsApp.</p>
+      <div class="portada__accion"><a class="boton boton--accion" href="#planes">Quiero mi catálogo</a><p class="nota">7 días gratis, sin tarjeta</p></div>
+    </div>
+    <div class="portada__b">
+      <p class="portada-t"><span>Manda</span> <span>un link.</span></p>
+      <div class="mensaje portada__mensaje">Hola, Carmen. Aquí está mi catálogo:<br><b>catalogo.shelo.mx/lucia</b><span class="mensaje__hora">10:24 <svg viewBox="0 0 19 12" aria-hidden="true"><path d="M1 6.5 4.5 10 11 2M8.5 9l1 1L17 2"/></svg></span></div>
+    </div>
+    <div class="telefono" aria-hidden="true"><div class="telefono__pantalla"><div class="telefono__cabeza"><b>Lucía Robles</b><span>Mi catálogo</span></div><div class="telefono__rejilla"></div></div></div>
+    <div class="monton" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="pedido" id="pedido">
+  <div class="pedido__texto llega">
+    <h2 class="titulo">Arma un pedido. Así te llega.</h2>
+    <p class="guia">Toca los productos como si fueras tu clienta.</p>
+  </div>
+  <div class="pedido__cuerpo">
+    <ul class="pedido__rejilla" id="rejilla"></ul>
+    <div class="pedido__lado"><div class="chat" aria-live="polite">
+      <div class="chat__cabeza"><span class="chat__foto" aria-hidden="true">C</span><div><b>Carmen, tu clienta</b><span id="chat-estado">viendo tu catálogo</span></div></div>
+      <div class="chat__cuerpo"><div class="mensaje" id="mensaje"></div><div class="mensaje mensaje--mio" id="respuesta" hidden>Gracias, Carmen. Te lo llevo el jueves.</div></div>
+      <button class="boton boton--accion" id="enviar" disabled>Enviar pedido</button>
+    </div></div>
+  </div>
+</section>
+
+<section class="noche en-oscuro" aria-labelledby="noche-t">
+  <img src="img/noche.webp" width="2400" height="1350" alt="De noche, un teléfono encendido entre productos muestra al catálogo respondiéndole a una clienta" loading="lazy">
+  <div class="noche__texto">
+    <h2 class="titulo llega" id="noche-t">11:08 p. m. <br>Tu clienta <br class="solo-pc">pregunta.</h2>
+    <p class="guia llega" style="--n:1">El asistente le responde, le recomienda y suma el producto al pedido. Tú lo lees en la mañana.</p>
+  </div>
+</section>
+
+<section class="link" id="link">
+  <h2 class="titulo llega">Tu catálogo se llama como tú.</h2>
+  <label class="link__campo llega" style="--n:1"><span>catalogo.shelo.mx/</span><input id="nombre" value="lucia" maxlength="14" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Escribe tu nombre para ver tu link"></label>
+  <ol class="pasos" id="pasos">
+    <li><h3 class="sub">Regístrate</h3><p>Con tu cuenta de Google.</p></li>
+    <li><h3 class="sub">Pon tu WhatsApp</h3><p>Y el país de tu catálogo.</p></li>
+    <li><h3 class="sub">Comparte tu link</h3><p>Los productos ya vienen cargados.</p></li>
+    <li><h3 class="sub">Recibe pedidos</h3><p>Llegan armados a tu WhatsApp.</p></li>
+  </ol>
+</section>
+
+<section class="planes" id="planes">
+  <div class="planes__izq">
+    <h2 class="titulo llega">¿Cuántas visitas esperas al mes?</h2>
+    <div class="segmentado" id="plan" role="radiogroup" aria-label="Visitas al mes">
+      <span class="segmentado__marca" aria-hidden="true"></span>
+      <button role="radio" aria-checked="false" data-plan="0">Hasta 250</button><button role="radio" aria-checked="true" data-plan="1">Hasta 500</button><button role="radio" aria-checked="false" data-plan="2">Sin límite</button>
+    </div>
+    <div class="precio"><span class="precio__signo">$</span><span class="cifra precio__cifra" id="precio">265</span><span class="precio__pie"><b id="plan-nombre">Premium</b><span id="plan-periodo">MXN al mes</span></span></div>
+    <label class="anual"><input type="checkbox" id="anual"><span class="anual__caja" aria-hidden="true"></span><span>Pagar el año y ahorrar 2 meses</span></label>
+  </div>
+  <div class="planes__der">
+    <dl class="ficha" id="ficha"></dl>
+    <a class="boton boton--accion" href="https://catalogo.shelo.mx/" target="_blank" rel="noopener">Probar 7 días gratis</a>
+    <p class="nota">Sin tarjeta. Si no sigues, no se cobra nada.</p>
+  </div>
+</section>
+
+<section class="dudas" id="dudas">
+  <h2 class="titulo llega">Antes de empezar</h2>
+  <div class="dudas__lista">
+    <details class="pregunta" name="d" open><summary>¿Me cobran al terminar los 7 días?</summary><p>No. Se cobra solo si decides seguir. Si no haces nada, tu cuenta pasa al plan gratuito.</p></details>
+    <details class="pregunta" name="d"><summary>¿Tengo que subir los productos?</summary><p>No. El catálogo ya trae los productos. Tú pones tu nombre, tu foto y tu WhatsApp.</p></details>
+    <details class="pregunta" name="d"><summary>¿Puedo cancelar cuando quiera?</summary><p>Sí, desde tu panel y sin penalización.</p></details>
+    <details class="pregunta" name="d"><summary>¿Me ayudan a configurarlo?</summary><p>Sí, por WhatsApp y paso a paso.</p></details>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="cierre__texto">
+    <h2 class="portada-t llega">Despierta con pedidos nuevos.</h2>
+    <a class="boton boton--accion llega" style="--n:1" href="#planes">Quiero mi catálogo</a>
+  </div>
+  <img src="img/grupo.webp" width="2400" height="1350" alt="Ocho productos de ejemplo sobre un fondo celeste" loading="lazy">
+</section>
+</main>
+<footer class="pie en-oscuro"><b>Catálogo Sheló</b><span>By Salud &amp; Glamour, 2026</span><span class="pie__nota">Propuesta de diseño. Productos, nombres y pedidos inventados.</span></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script><script src="pagina.js"></script>
+</body></html>
